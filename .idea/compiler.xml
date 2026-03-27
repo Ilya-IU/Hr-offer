@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.30/f195ee86e6c896ea47a1d39defbe20eb59cd149d/lombok-1.18.30.jar" />
+        </processorPath>
+        <module name="hr-offer-system.candidate-service.main" />
+        <module name="hr-offer-system.offer-service.main" />
+        <module name="hr-offer-system.calculation-service.main" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="calculation-service" target="17" />
+      <module name="calculation-service.main" target="17" />
+      <module name="calculation-service.test" target="17" />
+      <module name="candidate-service" target="17" />
+      <module name="candidate-service.main" target="17" />
+      <module name="candidate-service.test" target="17" />
+      <module name="offer-service" target="17" />
+      <module name="offer-service.main" target="17" />
+      <module name="offer-service.test" target="17" />
+      <module name="OfferSystem.calculation-service" target="17" />
+      <module name="OfferSystem.calculation-service.main" target="17" />
+      <module name="OfferSystem.calculation-service.test" target="17" />
+      <module name="OfferSystem.candidate-service" target="17" />
+      <module name="OfferSystem.candidate-service.main" target="17" />
+      <module name="OfferSystem.candidate-service.test" target="17" />
+      <module name="OfferSystem.offer-service" target="17" />
+      <module name="OfferSystem.offer-service.main" target="17" />
+      <module name="OfferSystem.offer-service.test" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

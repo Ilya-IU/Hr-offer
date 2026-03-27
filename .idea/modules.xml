@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/OfferSystem.iml" filepath="$PROJECT_DIR$/.idea/modules/OfferSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/calculation-service/OfferSystem.calculation-service.iml" filepath="$PROJECT_DIR$/.idea/modules/calculation-service/OfferSystem.calculation-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/calculation-service/OfferSystem.calculation-service.test.iml" filepath="$PROJECT_DIR$/.idea/modules/calculation-service/OfferSystem.calculation-service.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/candidate-service/OfferSystem.candidate-service.iml" filepath="$PROJECT_DIR$/.idea/modules/candidate-service/OfferSystem.candidate-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/candidate-service/OfferSystem.candidate-service.test.iml" filepath="$PROJECT_DIR$/.idea/modules/candidate-service/OfferSystem.candidate-service.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/offer-service/OfferSystem.offer-service.iml" filepath="$PROJECT_DIR$/.idea/modules/offer-service/OfferSystem.offer-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/offer-service/OfferSystem.offer-service.test.iml" filepath="$PROJECT_DIR$/.idea/modules/offer-service/OfferSystem.offer-service.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/calculation-service/hr-offer-system.calculation-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/calculation-service/hr-offer-system.calculation-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/candidate-service/hr-offer-system.candidate-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/candidate-service/hr-offer-system.candidate-service.main.iml" />
+    </modules>
+  </component>
+</project>
