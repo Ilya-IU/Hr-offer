@@ -1,0 +1,5 @@
+rootProject.name = 'hr-offer-system'
+
+include 'candidate-service'
+include 'calculation-service'
+include 'offer-service'
